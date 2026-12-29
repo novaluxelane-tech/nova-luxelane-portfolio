@@ -2,3 +2,114 @@
 @media(max-width:900px){.hero-grid{gap:15px}.hero-visual{transform:scale(.88)}.two-column{gap:45px}.expertise-grid{grid-template-columns:repeat(2,1fr)}.project{gap:25px}.contact-inner{gap:40px}}
 @media(max-width:680px){.container{width:min(100% - 36px,540px)}.site-header{height:68px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;padding:20px 24px 25px;border-bottom:1px solid #e7edf5;flex-direction:column;align-items:flex-start;gap:18px}.nav-links.open{display:flex}.hero{padding-top:55px}.hero-grid{grid-template-columns:1fr;gap:0}.hero h1{font-size:48px}.hero-intro{font-size:13px}.hero-visual{min-height:360px;transform:scale(.85);margin-top:-5px}.hero-proof{gap:15px;justify-content:space-between}.hero-proof strong{font-size:11px}.hero-proof span{font-size:9px}.hero-bottom-line{flex-wrap:wrap;gap:10px;font-size:8px}.hero-bottom-line i{width:18px}.section{padding:75px 0}.two-column,.contact-inner{grid-template-columns:1fr;gap:35px}.section h2{font-size:36px}.section-heading{display:block}.section-heading>p{margin-top:17px}.expertise-grid{grid-template-columns:1fr 1fr;gap:10px}.skill-card{padding:18px 14px;min-height:310px}.skill-card h3{font-size:14px}.skill-card p,.skill-card li{font-size:10px}.project{grid-template-columns:1fr;gap:18px;padding:15px}.project-reverse .project-visual,.project-reverse .project-info{order:initial}.project-visual{height:235px}.project-info{padding:8px 5px 12px}.project-info h3{font-size:20px}.journey-section .two-column{gap:45px}.approach-grid{grid-template-columns:1fr 1fr;gap:25px}.contact-panel{padding:25px}.footer-inner{gap:15px;flex-wrap:wrap}.footer-inner>span{order:3;width:100%}}
 @media(max-width:390px){.expertise-grid{grid-template-columns:1fr}.skill-card{min-height:auto}.skill-card p{min-height:0}.hero h1{font-size:42px}.hero-visual{transform:scale(.76);margin-left:-25px;margin-right:-25px}}
+
+
+/* NOVA LUXELANE SIGNATURE: MIDNIGHT NAVY / GOLD / WHITE */
+:root{--nl-navy:#071a32;--nl-deep:#030d1c;--nl-gold:#d6ad52;--nl-gold-light:#f4d98c;--nl-ink:#101820;--nl-muted:#68717d;--nl-line:#e8e1d1;--nl-white:#fff}
+body{color:var(--nl-ink);background:#fff}
+.site-header{background:rgba(3,13,28,.97);border-bottom:1px solid rgba(214,173,82,.35)}
+.brand{color:#fff;letter-spacing:2px}
+.brand b{color:var(--nl-gold)}
+.brand-mark{background:linear-gradient(145deg,#f4d98c,#b7862e);color:#071426;border-radius:50%;box-shadow:0 0 0 1px rgba(244,217,140,.35)}
+.nav-links{color:#e8eaf0}
+.nav-links>a:hover,.text-link:hover{color:var(--nl-gold-light)}
+.nav-cta{border:1px solid var(--nl-gold);color:var(--nl-gold-light);border-radius:2px}
+.menu-toggle{color:var(--nl-gold-light)}
+.nav-links{background:transparent}
+.brand-signature{position:relative;isolation:isolate;overflow:hidden;text-align:center;padding:30px 24px 27px;color:#fff;background:radial-gradient(ellipse at 80% 0%,#173a61 0,transparent 40%),linear-gradient(115deg,#030d1c,#09213d 58%,#030d1c);border-bottom:1px solid rgba(214,173,82,.55)}
+.brand-signature:before,.brand-signature:after{content:"";position:absolute;z-index:-1;pointer-events:none;border:1px solid rgba(214,173,82,.55);border-radius:50%;width:70vw;height:70vw;max-width:900px;max-height:900px;transform:rotate(-16deg)}
+.brand-signature:before{left:-48vw;top:-65vw;box-shadow:0 0 0 9px rgba(214,173,82,.08),0 0 0 18px rgba(214,173,82,.05)}
+.brand-signature:after{right:-48vw;bottom:-68vw}
+.signature-name{display:block;font:800 clamp(25px,4vw,42px)/1.1 Manrope,sans-serif;letter-spacing:4px}
+.signature-name b{color:var(--nl-gold)}
+.signature-company{display:block;margin-top:5px;color:#f5e6bd;font-size:11px;letter-spacing:9px}
+.signature-tagline{display:block;margin-top:13px;font:italic 500 clamp(14px,2vw,21px) Manrope,sans-serif;color:#fff}
+.signature-tagline b{color:var(--nl-gold-light)}
+.signature-services{display:block;margin-top:18px;color:#d7dce5;font-size:9px;font-weight:700;letter-spacing:2px}
+.hero{padding:82px 0 28px;background:radial-gradient(ellipse at 80% 30%,#153b64 0,transparent 42%),linear-gradient(135deg,#030d1c,#071a32 60%,#0b2544);color:#fff}
+.hero h1,.hero h2{color:#fff}
+.hero h1 span,.section h2 span{color:var(--nl-gold-light)}
+.eyebrow,.section-kicker,.mini-label,.project-meta,.contact-label{color:var(--nl-gold)}
+.status-dot{background:var(--nl-gold);box-shadow:0 0 0 4px rgba(214,173,82,.16)}
+.hero-role{color:#f1d58d}
+.hero-intro{color:#d2d9e3}
+.button-primary{background:linear-gradient(135deg,#f0d58d,#bd8d36);color:#101820;border-radius:2px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.button-primary:hover{background:#f7e3ae}
+.text-link{color:#f3e7c7}
+.hero-proof{border-color:rgba(255,255,255,.2)}
+.hero-proof strong{color:#f5d98d}
+.hero-proof span{color:#c0cad8}
+.hero-bottom-line{color:#d3bd86}
+.hero-bottom-line i{background:rgba(214,173,82,.55)}
+.visual-orbit{border-color:rgba(214,173,82,.28)}
+.orbit-two{border-color:rgba(244,217,140,.32)}
+.visual-card{background:linear-gradient(145deg,#0b2544,#030d1c);border:1px solid rgba(214,173,82,.65);border-radius:4px;box-shadow:0 25px 70px rgba(0,0,0,.45)}
+.spark{color:var(--nl-gold-light)}
+.visual-monogram span{color:var(--nl-gold)}
+.floating-note{background:#fffdf8;border:1px solid #dfc98e;border-radius:3px;box-shadow:0 12px 30px rgba(0,0,0,.22)}
+.note-icon{background:#f7edcf;color:#8c6727}
+.blue-icon{background:#f7edcf;color:#8c6727}
+.about-section,.expertise-section,.journey-section{background:#fff}
+.section h2{color:#111820}
+.about-copy p{color:#606b78}
+.about-copy .lead{color:#1a2b40}
+.about-facts{border-color:var(--nl-line)}
+.about-facts div{border-color:var(--nl-line)}
+.about-facts span,.approach-grid b{color:#a77b2d}
+.about-facts b{color:#1b2735}
+.expertise-grid{gap:15px}
+.skill-card{border:1px solid #e5dcc7;border-radius:3px;background:#fff}
+.skill-card:hover{border-color:var(--nl-gold);box-shadow:0 15px 35px rgba(93,65,19,.1)}
+.skill-icon{background:#f7f0df;color:#9b742f;border-radius:3px}
+.card-number{color:#b89a5d}
+.skill-card h3{color:#17263a}
+.skill-card p,.skill-card li{color:#68717d}
+.projects-section{background:#f7f5f0}
+.project{background:#fff;border:1px solid #e6dcc6;border-radius:3px}
+.marketplace-visual,.web-visual,.cafeteria-visual{background:linear-gradient(135deg,#081a30,#183b5c)}
+.browser-bar,.marketplace-content,.web-window,.cafe-card{background:#fffdf8}
+.marketplace-label,.web-brand{color:#9a762f}
+.marketplace-title,.web-big,.cafe-card b{color:#10233b}
+.marketplace-tags span,.project-tags span{background:#f4ecd9;color:#72531d;border:1px solid #e9dbb9}
+.marketplace-bars i{background:#d9bc76}
+.marketplace-bars i:nth-child(5){background:#a77b2d}
+.web-blocks i{background:#f4ecd9}
+.web-blocks i:nth-child(2){background:#e7d4a5}
+.map-pin{background:#b58a3b}
+.map-label,.map-legend{color:#6d582d}
+.map-legend span{background:#b58a3b}
+.cafe-button{background:#b58a3b;color:#101820;border-radius:2px}
+.project-info h3{color:#14253a}
+.project-status{color:#9b742f}
+.timeline{border-color:#dfd3b7}
+.timeline-dot{background:#b58a3b;border-color:#f3e8ce}
+.timeline-item small{color:#9b742f}
+.timeline-item h3{color:#1b2a3d}
+.timeline-item p,.journey-intro{color:#68717d}
+.approach-section{background:linear-gradient(120deg,#030d1c,#0b2544);color:#fff}
+.approach-section h2{color:#fff}
+.approach-section h2 span{color:var(--nl-gold-light)}
+.approach-grid>div{border-color:rgba(214,173,82,.45)}
+.approach-grid b{color:var(--nl-gold)}
+.approach-grid h3{color:#fff}
+.approach-grid p{color:#c4cfdd}
+.contact-section{background:linear-gradient(120deg,#030d1c,#0b2544);border-top:1px solid rgba(214,173,82,.5)}
+.contact-section h2 span{color:var(--nl-gold-light)}
+.contact-copy{color:#d0d8e3}
+.contact-panel{background:#fffdf8;color:#152238;border:1px solid #d6ad52;border-radius:3px}
+.contact-label{color:#9b742f}
+.contact-link{border-color:#e8dec8;color:#8c6727}
+.contact-link:hover{color:#172d48}
+.contact-footnote{color:#78818c}
+.footer{background:#030d1c;border-top:1px solid rgba(214,173,82,.45)}
+.footer-inner>span,.footer-inner>a:last-child{color:#c4cbd5}
+.footer-inner .brand{color:#fff}
+.footer-inner .brand b{color:var(--nl-gold)}
+@media(max-width:680px){
+ .nav-links{background:#030d1c;border-bottom:1px solid rgba(214,173,82,.45)}
+ .brand-signature{padding:24px 16px}
+ .signature-name{letter-spacing:2px}
+ .signature-company{letter-spacing:6px}
+ .signature-services{font-size:7px;letter-spacing:1px;line-height:1.8}
+ .hero{padding-top:55px}
+}
